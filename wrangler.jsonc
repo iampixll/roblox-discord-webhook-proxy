@@ -1,0 +1,9 @@
+{
+    // Name of the Cloudflare Worker (change to whatever you like)
+    "name": "roblox-discord-webhook-proxy",
+    "compatibility_date": "2026-08-05",
+    // Entry point — the script that handles every request
+    "main": "src/worker.js",
+    // Keep the *.workers.dev URL live (set false to serve only via a custom domain)
+    "workers_dev": true
+}
